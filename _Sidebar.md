@@ -1,5 +1,5 @@
 ### Presentation
-* [What is NoodlesPlate ?](https://github.com/aiekick/NoodlesPlate/wiki/What is NoodlesPlate ?)
+* [What is NoodlesPlate ?](https://github.com/aiekick/NoodlesPlate/wiki/NoodlesPlate)
 * [Requirements](https://github.com/aiekick/NoodlesPlate/wiki/Requirements)
 * [User Interface](https://github.com/aiekick/NoodlesPlate/wiki/Requirements)
 
