@@ -7,4 +7,4 @@
   * [From GlslSandbox](https://github.com/aiekick/NoodlesPlate/wiki/GlslSandbox)
   * [From VertexShaderArt](https://github.com/aiekick/NoodlesPlate/wiki/VertexShaderArt)
   * [From ShaderToy](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy)
-* Node Graph
+* [Node Graph](https://github.com/aiekick/NoodlesPlate/wiki/NodeGraph)
