@@ -9,7 +9,7 @@
   * [From ShaderToy](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy)
 * [Node Graph](https://github.com/aiekick/NoodlesPlate/wiki/NodeGraph)
 * [SoGLSL](https://github.com/aiekick/NoodlesPlate/wiki/SoGLSL)
-  * [Structure of a Shader File](https://github.com/aiekick/NoodlesPlate/wiki/Structure_of_a_Shader_File)
+  * [Shader File](https://github.com/aiekick/NoodlesPlate/wiki/Shader_File)
     * [FrameBuffer Section](https://github.com/aiekick/NoodlesPlate/wiki/FrameBuffer_Section)
     * [Uniforms Section](https://github.com/aiekick/NoodlesPlate/wiki/Uniforms_Section)
     * [Common Section](https://github.com/aiekick/NoodlesPlate/wiki/Common_Section)
