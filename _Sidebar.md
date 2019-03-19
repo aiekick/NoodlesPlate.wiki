@@ -1,7 +1,7 @@
 ### Presentation
 * [What is NoodlesPlate ?](https://github.com/aiekick/NoodlesPlate/wiki/NoodlesPlate)
 * [Requirements](https://github.com/aiekick/NoodlesPlate/wiki/Requirements)
-* [User Interface](https://github.com/aiekick/NoodlesPlate/wiki/Requirements)
+* [User Interface](https://github.com/aiekick/NoodlesPlate/wiki/UI)
 
 ### Features
 * [Shader Import](https://github.com/aiekick/NoodlesPlate/wiki/ShaderImport)
