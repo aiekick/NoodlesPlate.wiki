@@ -18,4 +18,16 @@
     * [Fragment Section](https://github.com/aiekick/NoodlesPlate/wiki/Fragment_Section)
     * [Note Section](https://github.com/aiekick/NoodlesPlate/wiki/Note_Section)
     * [Compute Section](https://github.com/aiekick/NoodlesPlate/wiki/Compute_Section)
+  * [Includes File](https://github.com/aiekick/NoodlesPlate/wiki/Includes_File)
+  * [Code Configs](https://github.com/aiekick/NoodlesPlate/wiki/Code_Configs)
+    * [On-Section](https://github.com/aiekick/NoodlesPlate/wiki/Code_Configs_On_Section)
+    * [In-Section](https://github.com/aiekick/NoodlesPlate/wiki/Code_Configs_In_Section)
+  * [Uniforms](https://github.com/aiekick/NoodlesPlate/wiki/Uniforms)
+    * [Widgets / Syntax](https://github.com/aiekick/NoodlesPlate/wiki/Uniforms_Widgets)
+      * [Slider](https://github.com/aiekick/NoodlesPlate/wiki/Uniforms_Widgets_Slider)
+      * [Buffer](https://github.com/aiekick/NoodlesPlate/wiki/Uniforms_Widgets_Buffer)
+      * [Camera](https://github.com/aiekick/NoodlesPlate/wiki/Uniforms_Widgets_Camera)
+      * [Gizmo](https://github.com/aiekick/NoodlesPlate/wiki/Uniforms_Widgets_Gizmo)
+
+
 
