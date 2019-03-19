@@ -9,7 +9,8 @@
   * [From VertexShaderArt](https://github.com/aiekick/NoodlesPlate/wiki/VertexShaderArt)
   * [From ShaderToy](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy)
 * [Node Graph](https://github.com/aiekick/NoodlesPlate/wiki/NodeGraph)
-* [SDF / Mesh Merge](https://github.com/aiekick/NoodlesPlate/wiki/SDF_MESH_MERGE)
+* [SDF / Mesh Merge](https://github.com/aiekick/NoodlesPlate/wiki/Sdf_Mesh_Merge)
+* [Picture Saving by Modif](https://github.com/aiekick/NoodlesPlate/wiki/Picture_Saving_By_Modif)
 
 ### [SoGLSL](https://github.com/aiekick/NoodlesPlate/wiki/SoGLSL)
 * [Shader File](https://github.com/aiekick/NoodlesPlate/wiki/Shader_File)
