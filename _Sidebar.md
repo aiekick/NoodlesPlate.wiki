@@ -4,6 +4,6 @@
 
 ### Features
 * Shader Import From
-  * GlslSandbox
-  * VertexShaderArt
-  * ShaderToy 
+  * [GlslSandbox](https://github.com/aiekick/NoodlesPlate/wiki/GlslSandbox)
+  * [VertexShaderArt](https://github.com/aiekick/NoodlesPlate/wiki/VertexShaderArt)
+  * [ShaderToy](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy)
