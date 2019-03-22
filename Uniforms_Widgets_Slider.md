@@ -7,7 +7,7 @@ uniform float(inf:sup:default:step) name");
 
 inf if the range inf value
 sup is the range sup value
-default is the defaurlt value. is set when the user clikc on the R(reset button) located before the slider
+default is the defaurlt value. is set when the user click on the R(reset button) located before the slider
 step is the step value. is its set to 0 or not present, the slider will not been stepped
 (step come to the next release)
 
