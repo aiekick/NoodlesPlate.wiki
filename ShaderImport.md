@@ -5,20 +5,42 @@ for the moment, three web site are supported (partially) :
   * [ShaderToy](https://www.shadertoy.com) (partially)
   * [VertexShaderArt](https://www.vertexshaderart.com/) (partially)
 
+## You have two ways :
+
 ### First way : by Custom URL
 For Import a Shader from a site like ShaderToy/GlslSandbox or VertexShaderArt you need to have a url of the shader you want to import, the site will be recognized automatically from the url
 Go To File/Import/Custom Url : 
 ![menu_file_import](https://user-images.githubusercontent.com/1434736/55074658-2b648a00-5091-11e9-85d3-53d86f987998.png)
 
-A bar will appear : 
+### Second Way : by Library of URL
+
+you can acces a internal library of all the urls : 
+* you have improted by the past
+* are already available in the release of NoodlesPlate.
+
+they are organized, by site, pseudo, and name
+
+this lib is saved in the config file, located in the same directory as the NoodlesPlate Exe.
+
+Go in File/import/From Sample Url/site
+
+![import_library](https://user-images.githubusercontent.com/1434736/55076965-f8bd9000-5096-11e9-8517-a4a369bc530f.png)
+
+## The Import Bar :
+
+After these two step, A bar will appear : 
+
 ![import_bar](https://user-images.githubusercontent.com/1434736/55074969-00c70100-5092-11e9-8270-a818753c4148.png)
+
+When you have the bar displayed :
 
 <ins>you have three fields :</ins>
 * the first field is for enable the use of a proxy
 * the second, is the apikey. only needed for the import from ShaderToy. go [here](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy) if you want to know how get it
 * the third, is the url of your shader
 
-if you need a proxy, check the checkbox 'Proxy?`and you will have this bar :
+if you need a proxy, check the checkbox 'Proxy?` and you will have this bar :
+
 ![import_bar_proxy](https://user-images.githubusercontent.com/1434736/55074953-f7d62f80-5091-11e9-9969-91d715306a4a.png)
 
 so for the proxy you need : 
