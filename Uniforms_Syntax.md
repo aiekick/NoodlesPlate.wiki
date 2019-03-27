@@ -1,4 +1,4 @@
-## The general syntac of a uniform is : 
+## The general syntax of a uniform in NoodlesPlate is : 
 
 `uniform(category) type(widget parameters) name; // comment`
 
