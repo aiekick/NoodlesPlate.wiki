@@ -47,12 +47,22 @@ so for the proxy you need :
 * in the first field to put the ip + port separated by ':'
 * in the secondc field to put the user + password separated by ':' also
 
-When you have finish, click on the 'load' button. The shader will be Imported, Compiled and Displayed.
+When you have finish, click on the 'load' button. The shader will be : 
+* Imported : 
 
 The import, consist to import text and media files related to a shader. 
 So the download of text is fast, but by example in the case of shadertoy, the download of media files, like pictures 2d/3d, sound or others, can take some times according to your connection.
 
-and after this step, the file creation, the compilation (according to the shader you import, and your GPU/CPU), can take more times.
+* Compiled : 
 
-there is no Progress Bar at this moment for that. so you need to be patient :)
+the compilation (according to the shader you import, and your GPU/CPU), can take more times.
+
+* Displayed.
+
+the display is quick, but he will not be displayed if you have erorrs due to the compilation
+
+there is no Progress Bar fro theese steps, at this moment for that. so you need to be patient :)
+
+
+
 
