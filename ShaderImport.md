@@ -1,4 +1,4 @@
-## Import of Shaders By url
+## Import of Shaders
 
 for the moment, three web site are supported (partially) :
   * [GlslSandbox](http://glslsandbox.com/) (fully)
