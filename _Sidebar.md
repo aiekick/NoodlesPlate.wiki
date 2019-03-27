@@ -4,7 +4,7 @@
 * [User Interface](https://github.com/aiekick/NoodlesPlate/wiki/UI)
 
 ### Features
-* [Shader Import](https://github.com/aiekick/NoodlesPlate/wiki/ShaderImport)
+* [Shader Import](https://github.com/aiekick/NoodlesPlate/wiki/Shader_Import)
   * [From GlslSandbox](https://github.com/aiekick/NoodlesPlate/wiki/GlslSandbox)
   * [From VertexShaderArt](https://github.com/aiekick/NoodlesPlate/wiki/VertexShaderArt)
   * [From ShaderToy](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy)
