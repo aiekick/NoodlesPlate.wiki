@@ -1,9 +1,9 @@
 ## Import of Shaders
 
 for the moment, three web site are supported (partially) :
-  * [GlslSandbox](http://glslsandbox.com/) (fully)
-  * [ShaderToy](https://www.shadertoy.com) (partially)
-  * [VertexShaderArt](https://www.vertexshaderart.com/) (partially)
+  * [GlslSandbox](http://glslsandbox.com/) (fully supported, see [here](https://github.com/aiekick/NoodlesPlate/wiki/GlslSandbox))
+  * [ShaderToy](https://www.shadertoy.com) (partially supported, see [here](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy))
+  * [VertexShaderArt](https://www.vertexshaderart.com/) (partially supported, see [here](https://github.com/aiekick/NoodlesPlate/wiki/VertexShaderArt))
 
 ## You have two ways :
 
