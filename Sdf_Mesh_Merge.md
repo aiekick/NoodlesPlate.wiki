@@ -155,3 +155,18 @@ after code save you will get that
 ![NoodlesPlate_MSVC_x64_Release_2019-07-13_22-55-56](https://user-images.githubusercontent.com/1434736/61176448-68617780-a5c1-11e9-9fe5-ca60b55a52c6.png)
 
 See the mesh perfeclty merged with your sdf shape
+
+## If you want open a mesh to MErge with your SDf : 
+
+you can show the Mesh Shader : fo in Menu Settings -> Show Mesh 
+
+go in config pane, open Section Config and SubSection 3d Mesh
+
+go in part "Mesh Settings" and open a 3D Model. (for the moment, you can open only obj file with trangle face)
+
+you will get that : 
+
+![2019-07-13_23-07-39](https://user-images.githubusercontent.com/1434736/61176559-10c40b80-a5c3-11e9-9988-b8a0e4b6d620.gif)
+
+i increased the radius fo the sphere for show the merging with beethoven :)
+
