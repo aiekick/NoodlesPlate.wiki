@@ -139,13 +139,19 @@ just add the function CalcDepth after the distance estimation :
 you pass in argument, the ray direction vecotr and your computed distahce to sdf
 
 ```cpp
-CalcDepth(rd,d); 
+float s = 1., d = 0., md = 50.;
+for (int i = 0; i < 100; i++)
+{
+	if (s < 0.001 || d > 50.) break;
+	s = map(ro + rd * d);
+	d += s * 0.8;
+}
+	
+CalcDepth(rd, d); 
 ``` 
-
-after the distance estimation
 
 after code save you will get that
 
 ![NoodlesPlate_MSVC_x64_Release_2019-07-13_22-55-56](https://user-images.githubusercontent.com/1434736/61176448-68617780-a5c1-11e9-9fe5-ca60b55a52c6.png)
 
-see the mesh merged with you sdf shape
+See the mesh perfeclty merged with your sdf shape
