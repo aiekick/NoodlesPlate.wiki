@@ -73,9 +73,18 @@ void main(void)
 }
 ```
 
+you get that : 
+
+![NoodlesPlate_MSVC_Debug_2019-07-13_22-10-27](https://user-images.githubusercontent.com/1434736/61176301-d48eac00-a5be-11e9-91f6-9d13013b4112.png)
+
 ### Use the world camera for ray origin and ray direction.
 
-First, Insert "#include "space3d.glsl" just after the tag @FRAGMENT
+First, Insert << #include "space3d.glsl" >> just after the tag @FRAGMENT
+
+```cpp
+@FRAGMENT
+#include "space3d.glsl"
+``` 
 Then, replace the lines  
 
 ```cpp
@@ -92,6 +101,8 @@ after code save, you get the hability to use camera for :
 * rotate around y axis with left mouse
 * zoom with the right button
 * the camera pane is in the panel Config
+
+![NoodlesPlate_MSVC_Debug_2019-07-13_22-21-02](https://user-images.githubusercontent.com/1434736/61176315-0a339500-a5bf-11e9-8a0d-9e425a132fda.png)
 
 ### You need to compute the depth value of current pixel
 
@@ -110,5 +121,29 @@ you can show the the girs and axis system to see the merging : fo in Menu Settin
 you will get that
 after code save you will get that
 
+![NoodlesPlate_MSVC_x64_Release_2019-07-13_22-41-36](https://user-images.githubusercontent.com/1434736/61176334-639bc400-a5bf-11e9-8a6b-69ade4b114af.png)
 
+### Get Backgroud Color
 
+finally if you want have bckagroud color or avoid useless calculation (for save fps)
+
+you can "discard" when no hit on the sdf. 
+
+just add the case no hit in the hit condition : 
+
+```cpp
+if (d < md)
+{
+	vec3 p = ro + rd * d;
+	vec3 n = getNor(p, 0.01);
+	col = n * 0.5 + 0.5;
+}
+else
+{
+	discard;
+}
+``` 
+
+after code save, you will get that (you can tune bakcground color in the main menu bar) 
+
+![NoodlesPlate_MSVC_x64_Release_2019-07-13_22-47-07](https://user-images.githubusercontent.com/1434736/61176387-4ca9a180-a5c0-11e9-8598-118a10ec905a.png)
