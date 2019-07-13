@@ -104,32 +104,12 @@ after code save, you get the hability to use camera for :
 
 ![NoodlesPlate_MSVC_Debug_2019-07-13_22-21-02](https://user-images.githubusercontent.com/1434736/61176315-0a339500-a5bf-11e9-8a0d-9e425a132fda.png)
 
-### You need to compute the depth value of current pixel
 
-just add the function CalcDepth after the distance estimation :
-
-you pass in argument, the ray direction vecotr and your computed distahce to sdf
-
-```cpp
-CalcDepth(rd,d); 
-``` 
-
-after the distance estimation
-
-you can show the the girs and axis system to see the merging : fo in Menu Settings -> Show 3D Space
-
-you will get that
-after code save you will get that
-
-![NoodlesPlate_MSVC_x64_Release_2019-07-13_22-41-36](https://user-images.githubusercontent.com/1434736/61176334-639bc400-a5bf-11e9-8a6b-69ade4b114af.png)
-
-### Get Backgroud Color
-
-finally if you want have bckagroud color or avoid useless calculation (for save fps)
+### Get Backgroud Color and avoid useless calculation
 
 you can "discard" when no hit on the sdf. 
 
-just add the case no hit in the hit condition : 
+just add the case "no hit" in the hit condition : 
 
 ```cpp
 if (d < md)
@@ -146,4 +126,26 @@ else
 
 after code save, you will get that (you can tune bakcground color in the main menu bar) 
 
-![NoodlesPlate_MSVC_x64_Release_2019-07-13_22-47-07](https://user-images.githubusercontent.com/1434736/61176387-4ca9a180-a5c0-11e9-8598-118a10ec905a.png)
+show the the grid and axis system to see the merging : fo in Menu Settings -> Show 3D Space
+
+so you get : 
+
+![NoodlesPlate_MSVC_x64_Release_2019-07-13_22-54-23](https://user-images.githubusercontent.com/1434736/61176436-3cde8d00-a5c1-11e9-9152-381079648eab.png)
+
+### compute the depth value of current pixel for have nice merge
+
+just add the function CalcDepth after the distance estimation :
+
+you pass in argument, the ray direction vecotr and your computed distahce to sdf
+
+```cpp
+CalcDepth(rd,d); 
+``` 
+
+after the distance estimation
+
+after code save you will get that
+
+![NoodlesPlate_MSVC_x64_Release_2019-07-13_22-55-56](https://user-images.githubusercontent.com/1434736/61176448-68617780-a5c1-11e9-9fe5-ca60b55a52c6.png)
+
+see the mesh merged with you sdf shape
