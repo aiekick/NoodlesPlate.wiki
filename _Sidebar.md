@@ -9,7 +9,7 @@
 * [Pixel Debugging](https://github.com/aiekick/NoodlesPlate/wiki/Pixel-Debugging)
   * [Values Under Mouse](https://github.com/aiekick/NoodlesPlate/wiki/Debugging-Pixel-Values-Under-Mouse)
   * [Values Under Line](https://github.com/aiekick/NoodlesPlate/wiki/Debugging-Pixel-Values-Under-Line)
-  * [2D/3D Normals](https://github.com/aiekick/NoodlesPlate/wiki/Display---Test-your-2D-3D-Normals)
+  * [2D/3D Normals](https://github.com/aiekick/NoodlesPlate/wiki/Test-your-2D-3D-Normals)
   * [Point With Gizmo Help](https://github.com/aiekick/NoodlesPlate/wiki/Display-Point-with-Gizmo---Control-Gizmo-Via-Buffer)
 * [Shader Import](https://github.com/aiekick/NoodlesPlate/wiki/Shader_Import)
   * [From GlslSandbox](https://github.com/aiekick/NoodlesPlate/wiki/GlslSandbox)
