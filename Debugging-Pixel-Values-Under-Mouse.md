@@ -1,0 +1,1 @@
+Debugging Pixel Values Under Mouse
