@@ -11,7 +11,7 @@
   * [Values Under Line](https://github.com/aiekick/NoodlesPlate/wiki/Debugging-Pixel-Values-Under-Line)
   * [2D/3D Normals](https://github.com/aiekick/NoodlesPlate/wiki/Test-your-2D-3D-Normals)
   * [Point With Gizmo Help](https://github.com/aiekick/NoodlesPlate/wiki/Display-Point-with-Gizmo---Control-Gizmo-Via-Buffer)
-* [Save Pict per code modif](https://github.com/aiekick/NoodlesPlate/wiki/Picture_Saving_By_Modif)
+* [Save Pict per code modif](https://github.com/aiekick/NoodlesPlate/wiki/Save-Pictures-After-Each-Code-Modification)
 * [Shader Import](https://github.com/aiekick/NoodlesPlate/wiki/Shader_Import)
   * [From GlslSandbox](https://github.com/aiekick/NoodlesPlate/wiki/GlslSandbox)
   * [From ShaderToy](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy)
