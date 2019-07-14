@@ -4,6 +4,7 @@
 * [User Interface](https://github.com/aiekick/NoodlesPlate/wiki/UI)
 
 ### Features
+* [The World Camera](https://github.com/aiekick/NoodlesPlate/wiki/The-World-Camera)
 * [SDF Merging with Mesh](https://github.com/aiekick/NoodlesPlate/wiki/Sdf_Mesh_Merge)
 * [Shader Import](https://github.com/aiekick/NoodlesPlate/wiki/Shader_Import)
   * [From GlslSandbox](https://github.com/aiekick/NoodlesPlate/wiki/GlslSandbox)
