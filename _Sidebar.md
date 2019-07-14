@@ -6,7 +6,7 @@
 ### Features
 * [The World Camera](https://github.com/aiekick/NoodlesPlate/wiki/The-World-Camera)
 * [Merge Sdf With Mesh](https://github.com/aiekick/NoodlesPlate/wiki/Merge-Sdf-With-Mesh)
-* [Pixel Debugging](https://github.com/aiekick/NoodlesPlate/wiki/Pixel-Debugging)
+* Pixel Debugging
   * [Values Under Mouse](https://github.com/aiekick/NoodlesPlate/wiki/Debugging-Pixel-Values-Under-Mouse)
   * [Values Under Line](https://github.com/aiekick/NoodlesPlate/wiki/Debugging-Pixel-Values-Under-Line)
   * [2D/3D Normals](https://github.com/aiekick/NoodlesPlate/wiki/Test-your-2D-3D-Normals)
