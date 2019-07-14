@@ -67,7 +67,8 @@ void main(void)
 
 you get that : 
 
-![NoodlesPlate_MSVC_Debug_2019-07-13_22-10-27](https://user-images.githubusercontent.com/1434736/61176301-d48eac00-a5be-11e9-91f6-9d13013b4112.png)
+![NoodlesPlate_MSVC_Debug_2019-07-14_04-03-40](https://user-images.githubusercontent.com/1434736/61178385-61039380-a5ec-11e9-855e-62c2cf179afe.png)
+
 
 ### Use the world camera for ray origin and ray direction.
 
