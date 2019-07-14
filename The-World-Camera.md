@@ -1,4 +1,4 @@
-## With NoodlesPlate you can have a camera for manipulate easily your shader
+## you can have a camera for manipulate easily your shader
 
 ### Consider this minimal Sdf Shader : 
 
@@ -65,14 +65,14 @@ void main(void)
 }
 ```
 
-you get that : 
+<ins> you get that :</ins>  
 
 ![NoodlesPlate_MSVC_Debug_2019-07-14_04-03-40](https://user-images.githubusercontent.com/1434736/61178385-61039380-a5ec-11e9-855e-62c2cf179afe.png)
 
 
 ### Use the world camera for ray origin and ray direction.
 
-First, Insert << #include "space3d.glsl" >> just after the tag @FRAGMENT
+<ins> First, Insert << #include "space3d.glsl" >> just after the tag @FRAGMENT</ins> 
 
 ```cpp
 @FRAGMENT
@@ -90,7 +90,7 @@ vec3 ro = getRayOrigin();
 vec3 rd = getRayDirection();
 ``` 
 
-after code save, you get the hability to use camera for : 
+<ins> after code save, you get the hability to use camera for :</ins> 
 * rotate around y axis with left mouse
 * zoom with the right button
 * the camera pane is in the panel Config
