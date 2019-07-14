@@ -13,3 +13,5 @@ need improveing / debug, i let it be in the frist beat release, but will chnage 
 
 it need to be a system for manipulate buffers, and assmeble cutom fucntion from a library.
 the goal of this is not to become a full nodegraph creation systeme, but a mixed, classical code / and quick tuning :)
+
+## 13/07/2019 : deactivated for the moment due to crahs and bugs. need more time for have a good system
