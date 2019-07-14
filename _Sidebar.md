@@ -12,7 +12,7 @@
   * [2D/3D Normals](https://github.com/aiekick/NoodlesPlate/wiki/Test-your-2D-3D-Normals)
   * [Point With Gizmo Help](https://github.com/aiekick/NoodlesPlate/wiki/Display-Point-with-Gizmo---Control-Gizmo-Via-Buffer)
 * [Save Pict per code modif](https://github.com/aiekick/NoodlesPlate/wiki/Save-Pictures-After-Each-Code-Modification)
-* [Many Attachment per FBO](https://github.com/aiekick/NoodlesPlate/wiki/Many-Attachment-per-FBO)
+* [Many Attachment per FBO](https://github.com/aiekick/NoodlesPlate/wiki/Many-Attachments-per-FBO)
 * [Shader Import](https://github.com/aiekick/NoodlesPlate/wiki/Shader_Import)
   * [From GlslSandbox](https://github.com/aiekick/NoodlesPlate/wiki/GlslSandbox)
   * [From ShaderToy](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy)
