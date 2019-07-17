@@ -18,6 +18,7 @@
   * [From ShaderToy](https://github.com/aiekick/NoodlesPlate/wiki/ShaderToy)
   * [From VertexShaderArt](https://github.com/aiekick/NoodlesPlate/wiki/VertexShaderArt)
 * [Node Graph](https://github.com/aiekick/NoodlesPlate/wiki/NodeGraph)
+* [Templates](https://github.com/aiekick/NoodlesPlate/wiki/Templates-System)
 
 ### [SoGLSL](https://github.com/aiekick/NoodlesPlate/wiki/SoGLSL)
 * [Shader File](https://github.com/aiekick/NoodlesPlate/wiki/Shader_File)
