@@ -1,3 +1,5 @@
+# WORK IN PROGRESS
+
 you can create your own templates file, for start quickly a new shader with your customization.
 
 in the directory of the app, you have the direcotry templates now.
