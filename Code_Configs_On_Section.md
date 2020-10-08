@@ -27,13 +27,17 @@ if we select toto
 we will obtain the shader :
 
 @UNIFORMS SECTION(toto)
+
 @VERTEX
+
 @FRAGMENT SECTION(toto)
 
 and if we select toto2 we will obtain :
 
 @UNIFORMS SECTION(toto2)
+
 @VERTEX
+
 @FRAGMENT SECTION(toto2)
 
 the interesting things, is, with include files.
